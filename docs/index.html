@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Supplementary experiments for CEGIS-Synthesized Feedback with Residual Compensation for Fault-Tolerant Control of Underwater Robots.">
+  <meta name="theme-color" content="#f5f7f8">
+  <title>CEGIS-PFTC | Underwater Robot Control</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#video">Skip to project video</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./">CEGIS<span>–</span>PFTC</a>
+      <nav aria-label="Project sections">
+        <a href="#video">Video</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#method">Method</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="paper-title">
+      <p class="eyebrow">IEEE Transactions on Industrial Electronics · Supplementary material</p>
+      <h1 id="paper-title">CEGIS-Synthesized Feedback with Residual Compensation for Fault-Tolerant Control of Underwater Robots</h1>
+      <p class="authors">Yafei Wei, Engang Tian, Binghe Zhao, Qinghao Zhang, and Hongtian Chen</p>
+      <p class="summary">Water-tank experiments demonstrate depth-holding cruise with nominal actuation and under combined horizontal and vertical thruster degradation.</p>
+      <a class="primary" href="#video"><span aria-hidden="true">▶</span> Watch the experiment</a>
+    </section>
+
+    <section id="video" aria-labelledby="video-title">
+      <div class="section-head">
+        <h2 id="video-title">Project video</h2>
+        <a class="download" href="assets/supplementary-video.mp4" download="TIE_Supplementary_Video.mp4">Download MP4 <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="movie">
+        <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/video-poster.webp" aria-label="Supplementary Video S1, water-tank cruise experiments">
+          <source src="assets/supplementary-video.mp4" type="video/mp4">
+          <a href="assets/supplementary-video.mp4">Open Supplementary Video S1</a>
+        </video>
+        <figcaption>Supplementary Video S1 · 1 min 39 s · Experiment footage plays at 2× speed.</figcaption>
+      </figure>
+    </section>
+
+    <section id="experiments" class="section" aria-labelledby="experiments-title">
+      <h2 id="experiments-title">Cruise experiments</h2>
+      <p class="section-copy">Both runs use the proposed CEGIS-PFTC controller and a 0.65 m target depth. Depth RMSE is computed over the 0–60 s experimental windows.</p>
+      <div class="cases">
+        <article class="case">
+          <p class="eyebrow">Case IV</p>
+          <h3>Nominal cruise</h3>
+          <p>All thrusters operate at nominal effectiveness.</p>
+          <p class="metric"><strong>8.03</strong> mm <span>Depth RMSE</span></p>
+        </article>
+        <article class="case">
+          <p class="eyebrow">Case V</p>
+          <h3>Combined degradation</h3>
+          <p>H1 and V1 each retain 50% effectiveness from 20 to 30 s on the experiment clock.</p>
+          <p class="metric"><strong>9.20</strong> mm <span>Depth RMSE</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="method" class="section method" aria-labelledby="method-title">
+      <div>
+        <h2 id="method-title">Control approach</h2>
+        <p class="section-copy">Geometry-dependent counterexample-guided inductive synthesis (CEGIS) computes a common feedback gain and quadratic contraction certificate. During operation, the controller combines feedback with projected residual compensation, reference admission, and bounded thrust allocation.</p>
+        <p class="section-copy">The certificate covers the prescribed single-thruster family. The simultaneous degradation in Case V is an experimental stress test outside that family.</p>
+      </div>
+      <figure class="platform">
+        <img src="assets/underwater-robot.webp" width="720" height="405" loading="lazy" alt="Blue underwater robot with a tracked chassis and thrusters">
+        <figcaption>Underwater robot used in the water-tank tests.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Supplementary material for the CEGIS-PFTC manuscript</p>
+    <a href="#paper-title">Back to top ↑</a>
+  </footer>
+</body>
+</html>
